@@ -1,31 +1,187 @@
-<h1 align="center">Hi 👋, I'm Rohan Wandre</h1>
+ <div align="center">
 
+  <!-- Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10,25,47&height=230&section=header&text=Rohan%20Ramesh%20Wandre%20🚀&fontSize=40&fontAlignY=36&desc=MSc%20NLP%20%40%20University%20of%20Trier%20%7C%20AI%2FML%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Rohan Wandre Banner"/>
 
-<img align="center" alt="Coding" width="1200" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif"/>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rohan9024&label=Profile%20views&color=0e75b6&style=flat" alt="rohan9024" /> </p>
+  <!-- Animated Typing Headline -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=MSc+Natural+Language+Processing+%40+University+of+Trier;AI%2FML+Engineer+%E2%80%A2+LLM+Pipelines+%26+Agentic+Workflows;Creator+of+Open-Source+PyPI+%26+npm+Packages;Building+Reliable+AI+Infrastructure;Published+IEEE+Researcher+%28ICAAIC+2025%29" alt="Typing SVG"/>
+  </a>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rohan9024" alt="rohan9024" /></a> </p>
+  <br/><br/>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+  <!-- Profile Links -->
+  <a href="https://rohanwandre.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://linkedin.com/in/rohan-wandre-3796641b1/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:s2rowand@uni-trier.de">
+    <img src="https://img.shields.io/badge/Email-Contact-D9381E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://komarev.com/ghpvc/?username=rohan9024&label=Profile%20Views&color=0ea5e9&style=for-the-badge">
+    <img src="https://komarev.com/ghpvc/?username=rohan9024&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views"/>
+  </a>
 
-- 🌱 I’m currently learning **AI/ML**
+</div>
 
-- 💬 Ask me about **React, Next JS, React Native**
+---
 
-- 📫 How to reach me **rohanwandre24@gmail.com**
+## 🧠 About Me
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1Vf00_b0oaCjFnqd2x87o1D0dwY84NtrD/view?usp=sharing](https://drive.google.com/file/d/1Vf00_b0oaCjFnqd2x87o1D0dwY84NtrD/view?usp=sharing)
+- 🎓 **Education:** MSc in Natural Language Processing at the **University of Trier, Germany** 🇩🇪 | B.E. in Computer Engineering (SIES GST, German Grade: **1.8 – Gut**).
+- 💼 **Industry Background:**
+  - **AI Engineering Intern @ SPH Consulting, Germany** — Developed autonomous B2B agentic workflows using n8n and LLM orchestration, Intelligent Document Processing (IDP/OCR pipelines), and Monte Carlo metric forecasting.
+  - **Machine Learning / Computer Vision Intern @ Rajasthan Police HQ, India** — Deployed real-time deep learning ANPR models and engineered low-latency multithreaded FastAPI inference backends.
+- 📍 **Current Status:** Available for **AI/ML internships and Werkstudent opportunities** in Germany 🇩🇪 and Luxembourg 🇱🇺.
+- 🔬 **Interests:** NLP, LLM infrastructure, AI agents, RAG systems, AI evaluation, data engineering, and open-source developer tooling.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/rohan-wandre-3796641b1/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/rohan-wandre-3796641b1/" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## 🌟 Featured Flagship Systems
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rohan9024&show_icons=true&locale=en&layout=compact" alt="rohan9024" /></p>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rohan9024&show_icons=true&locale=en" alt="rohan9024" /></p>
+### 🏥 [PharmaLink](https://rohanwandre.vercel.app/pharmalink)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rohan9024&" alt="rohan9024" /></p>
+**Predictive Healthcare Supply Chain & Demand Intelligence**
+
+An intelligent pharmaceutical forecasting and supply chain system designed to analyze demand patterns and help mitigate medical drug stockouts.
+
+**Core Stack:**
+- Python
+- XGBoost
+- Random Forest
+- Prophet
+- FastAPI
+- React
+
+**Research:** Published IEEE Conference Paper at ICAAIC 2025.
+
+[Explore PharmaLink ↗](https://rohanwandre.vercel.app/pharmalink)
+
+</td>
+<td width="50%" valign="top">
+
+### 💳 [FinServe](https://rohanwandre.vercel.app/finserve)
+
+**Intelligent Document Processing & Financial Workflows**
+
+An enterprise-oriented financial AI platform focused on automated document parsing, invoice-to-ledger extraction, and financial compliance verification.
+
+**Core Stack:**
+- Python
+- LLM Orchestration
+- OCR Pipelines
+- n8n
+- FastAPI
+- Docker
+
+**Focus:** Tabular extraction, invoice intelligence, and schema-enforced data processing.
+
+[Explore FinServe ↗](https://rohanwandre.vercel.app/finserve)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📦 Published Open-Source Packages
+
+Building developer-focused tools across Python and JavaScript ecosystems, with a focus on AI infrastructure, data integrity, reliability, and automation.
+
+| Package | Registry | Installation | Description |
+|:---|:---:|:---|:---|
+| **@rohan9024/llmrouter** | npm | `npm i @rohan9024/llmrouter` | Intelligent LLM routing with latency/cost-aware provider selection and fallbacks. |
+| **invcheck** | PyPI / npm | `pip install invcheck` | Invoice verification utility for IDP pipelines, tax integrity, and schema auditing. |
+| **redact0** | PyPI / npm | `pip install redact0` | PII sanitization and data masking to help prevent confidential information leakage into LLM prompts. |
+| **sheet-unmess** | PyPI | `pip install sheet-unmess` | Forensic-style messy Excel and CSV ingestion, normalization, reconciliation, and audit receipts. |
+| **@rohan9024/retrykit** | npm | `npm i @rohan9024/retrykit` | Provider-aware retries, rate-limit intelligence, exponential backoff, and request resilience for AI applications. |
+
+### 🔗 Explore Packages
+
+- [llmrouter – npm](https://www.npmjs.com/package/@rohan9024/llmrouter)
+- [invcheck – PyPI](https://pypi.org/project/invcheck/)
+- [invcheck – npm](https://www.npmjs.com/package/invcheck)
+- [redact0 – PyPI](https://pypi.org/project/redact0/)
+- [redact0 – npm](https://www.npmjs.com/package/@rohan9024/redact0)
+- [sheet-unmess – PyPI](https://pypi.org/project/sheet-unmess/)
+- [sheet-unmess – GitHub](https://github.com/rohan9024/sheet-unmess)
+- [retrykit – npm](https://www.npmjs.com/package/@rohan9024/retrykit)
+- [retrykit – GitHub](https://github.com/rohan9024/retrykit)
+
+---
+
+## 📜 Publications & Certifications
+
+- 📄 **IEEE Conference Publication:** *Comparative Analysis of Demand Forecasting Models for Medical Drugs: XGBoost, Random Forest, and Prophet.*
+  - 4th International Conference on Applied Artificial Intelligence and Computing (ICAAIC 2025).
+  - Pages 1211–1215.
+  - [DOI: 10.1109/ICAAIC64647.2025.11331141](https://doi.org/10.1109/ICAAIC64647.2025.11331141)
+
+- 🏅 **Oracle Certified:** Cloud Infrastructure 2025 Generative AI Professional.
+- 🏅 **Oracle Certified:** AI Vector Search Certified Professional.
+- 🏆 **National Finalist:** Smart India Hackathon (SIH 2024).
+- 🌐 **Open-Source Contributor:** [Ethereum Foundation – ethereum.org](https://github.com/ethereum/ethereum-org-website).
+
+---
+
+## 🛠️ Technical Competencies
+
+| Domain | Technologies & Tools |
+|:---|:---|
+| **AI, ML & NLP** | PyTorch, Transformers, LangChain, Scikit-Learn, OpenCV, Faster-Whisper, LoRA/PEFT, Vector Embeddings |
+| **LLM & AI Infrastructure** | LLM APIs, RAG, Agentic Workflows, LLM Orchestration, AI Evaluation |
+| **Backend & MLOps** | FastAPI, Docker, WebSockets, n8n Automation, CI/CD Pipelines, MLflow, Playwright, REST APIs |
+| **Languages & Tooling** | Python, TypeScript, JavaScript, C++, SQL, pandas, NumPy, Git/GitHub |
+| **Databases & Cloud** | Oracle AI Vector Search, PostgreSQL, MySQL, Firebase, GCP, OCI |
+| **Spoken Languages** | English (B2 – IELTS 6.5), German (B1 TELC Certified, B2 in progress), Hindi, Marathi |
+
+---
+
+## 📊 GitHub Activity & Insights
+
+<div align="center">
+
+  <!-- Contribution Streak -->
+  <a href="https://github.com/rohan9024">
+    <img src="https://streak-stats.demolab.com/?user=rohan9024&theme=tokyonight&hide_border=true&stroke=38bdf8" alt="GitHub Contribution Streak" width="75%"/>
+  </a>
+
+  <br/><br/>
+
+  <!-- GitHub Profile Links -->
+  <a href="https://github.com/rohan9024?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Repositories-181717?style=for-the-badge&logo=github" alt="Repositories"/>
+  </a>
+  <a href="https://github.com/rohan9024?tab=stars">
+    <img src="https://img.shields.io/badge/View-Starred_Projects-yellow?style=for-the-badge&logo=github" alt="Starred Projects"/>
+  </a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Let's Build Something Impactful
+
+**Interested in AI infrastructure, NLP, LLM systems, data engineering, and open-source development.**
+
+Let's connect, collaborate, and build reliable AI systems together.
+
+<br/>
+
+<a href="https://linkedin.com/in/rohan-wandre-3796641b1/">
+  <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"/>
+</a>
+
+<br/><br/>
+
+<sub>⭐ If you find my projects useful, consider starring my repositories!</sub>
+
+</div>
